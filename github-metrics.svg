@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            61245 Commits
+                            61277 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -88,7 +88,7 @@
                                 <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                 <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                             </svg>
-                            205 Issues opened
+                            206 Issues opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -159,7 +159,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
                                     </svg>
-                                    84 Releases
+                                    85 Releases
                                 </div>
                                 <div class="field">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -225,14 +225,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="349.8673228631275" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="349.8673228631275" y="0" width="63.56494308073897" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="413.4322659438665" y="0" width="17.998336714596444" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="431.43060265846293" y="0" width="12.009504368886597" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="443.44010702734954" y="0" width="9.673028278145186" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="453.1131353054947" y="0" width="2.6001124562730853" height="8" fill="#0298c3"/>
-                    <rect mask="url(#languages-bar)" x="455.71324776176783" y="0" width="2.3827011646542053" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="458.09594892642207" y="0" width="1.904051073577967" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="349.26193456812865" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="349.26193456812865" y="0" width="64.25090923848741" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="413.51284380661605" y="0" width="17.96719353069662" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="431.48003733731264" y="0" width="11.988723881831776" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="443.4687612191444" y="0" width="9.656290681593267" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="453.1250519007377" y="0" width="2.595613386071767" height="8" fill="#0298c3"/>
+                    <rect mask="url(#languages-bar)" x="455.72066528680944" y="0" width="2.3785782892059992" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="458.09924357601545" y="0" width="1.9007564239845405" height="8" fill="#663399"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -304,7 +304,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="2999.9733333333334 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="3001.42 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -332,7 +332,7 @@
                                     <span class="prefix">Master</span>
                                     contributor
                                 </div>
-                                <div class="text">Opened 30032 pull requests</div>
+                                <div class="text">Opened 30046 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement s largeable-width-half">
@@ -384,7 +384,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="125.01848049281313 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="125.10335386721425 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g xmlns="http://www.w3.org/2000/svg" transform="translate(5 4)" fill="none" fill-rule="evenodd">
@@ -477,7 +477,7 @@
                                 <div class="title">
                                     <span class="prefix">Super</span>
                                     developer
-                                    <span class="gh">ranked 435k out of 260m users</span>
+                                    <span class="gh">ranked 435k out of 262m users</span>
                                 </div>
                                 <div class="text">Published 81 public repositories</div>
                             </div>
@@ -635,7 +635,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Influencer
-                                    <span class="gh">ranked 504k out of 260m users</span>
+                                    <span class="gh">ranked 504k out of 262m users</span>
                                 </div>
                                 <div class="text">Followed by 40 users</div>
                             </div>
@@ -900,7 +900,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 5 Dec 2026, 13:58:07 (timezone Europe/Rome) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 5 Dec 2026, 22:09:43 (timezone Europe/Rome) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
